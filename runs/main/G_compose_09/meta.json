@@ -1,0 +1,19 @@
+{
+ "app": "compose",
+ "workload": "G",
+ "seconds": 30,
+ "scale": 8,
+ "before": {
+  "battery": 83,
+  "temp_c": 30.4,
+  "awake": true
+ },
+ "cpu_percent": 203.34500194471792,
+ "pss_mb": 204.185546875,
+ "displayed_ms": 301,
+ "after": {
+  "battery": 83,
+  "temp_c": 30.4,
+  "awake": true
+ }
+}

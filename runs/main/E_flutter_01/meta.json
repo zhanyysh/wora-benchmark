@@ -1,0 +1,19 @@
+{
+ "app": "flutter",
+ "workload": "E",
+ "seconds": 30,
+ "scale": 1,
+ "before": {
+  "battery": 80,
+  "temp_c": 29.1,
+  "awake": true
+ },
+ "cpu_percent": 37.37994621590117,
+ "pss_mb": 107.4111328125,
+ "displayed_ms": null,
+ "after": {
+  "battery": 80,
+  "temp_c": 29.2,
+  "awake": true
+ }
+}
